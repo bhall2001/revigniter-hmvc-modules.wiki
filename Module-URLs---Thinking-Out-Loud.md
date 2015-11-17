@@ -13,7 +13,7 @@ Standard revIgniter recipe:
 3. The third, and any additional segments, represent any variables that will be passed to the controller.
 These segments are not, as one might think, bound to specific parameters of any handlers.
 
-HMVC Modules recipe:
+revIgniter HMVC Modules recipe:
 
 `example.com/module/[controller]/handler/ID`
 
