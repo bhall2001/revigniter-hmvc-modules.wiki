@@ -11,15 +11,16 @@ Standard revIgniter recipe:
 1. The first segment represents the controller script that should be invoked.
 2. The second segment represents the controller handler, that should be called.
 3. The third, and any additional segments, represent any variables that will be passed to the controller.
-These segments are not, as one might think, bound to specific parameters of any handlers.
 
 revIgniter HMVC Modules recipe:
 
-`example.com/module/[controller]/handler/ID`
+`example.com/module[/controller]/handler/ID`
 
 1. The first segment represents the Module.
 2. The second segment represents the controller script that should be invoked and is optional. If omitted, there must be a controller in either module/controllers OR application/controllers named the same as the module.
 3. The third segment represents the controller handler, that should be called.
 4. The fourth, and any additional segments, represent any variables that will be passed to the controller.
+
 These segments are not, as one might think, bound to specific parameters of any handlers.
+
 The URI Library and the urlHelper contain handlers that make it easy to work with your URI data. In addition, your URLs can be remapped using the URI Routing feature for more flexibility.
