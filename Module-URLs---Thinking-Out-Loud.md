@@ -2,7 +2,7 @@ This is more of a rambling right now as I'm getting to the point where I need to
 
 By default, URLs in revIgniter are designed to be search-engine and human friendly. Rather than using the standard "query string" approach to URLs that is synonymous with dynamic systems, revIgniter uses a segment-based approach.
 
-Adding in hierarchal Modules can complicate URLs. But they really don't have to. Here's how (I think) they work.
+Adding in hierarchal Modules may appear to complicate URLs. But they really don't have to. Here's how (I think) they work.
 
 Standard revIgniter recipe:
 
