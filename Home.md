@@ -6,7 +6,8 @@ Supported HMVC Methods (to date)
 
 * controllers
 ```
-/module -- must have controller named same as module or you will get a 404 error
+/module -- must have controller named same as module
+/module/handler -- must have controller named same as module
 /module/controller
 /module/controller/handler
 ```
