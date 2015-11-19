@@ -4,6 +4,15 @@ This page updated on progress.
 
 Supported HMVC Methods (to date)
 
+* controllers
+```
+/module -- must have controller named same as module or you will get a 404 error
+/module/controller
+/module/controller/handler
+```
+
+**What is not handled yet is /module/handler**
+
 * views
 
 ***
