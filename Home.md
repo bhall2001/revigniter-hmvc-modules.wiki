@@ -16,6 +16,9 @@ Supported HMVC Methods (to date)
 * views
 
 ***
+**2015-Nov-19**
+
+Added in initial support for Module Controllers.
 
 **2015-Nov-17**
 
