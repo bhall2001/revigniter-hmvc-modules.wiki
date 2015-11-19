@@ -11,15 +11,15 @@ Supported HMVC Methods (to date)
 /module/controller
 /module/controller/handler
 ```
-
-**What is not handled yet is /module/handler**
-
+* models
 * views
 
 ***
 **2015-Nov-19**
 
-Added in initial support for Module Controllers.
+Added in initial support for HMVC Models.
+Added the sample Chat server from docs as an example for Models.
+Added in initial support for HMVC Controllers.
 
 **2015-Nov-17**
 
