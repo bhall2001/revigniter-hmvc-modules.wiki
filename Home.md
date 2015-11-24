@@ -4,13 +4,16 @@ This page updated on progress.
 
 Supported HMVC Methods (to date)
 
-* controllers
 ```
 /module -- must have controller named same as module
 /module/handler -- must have controller named same as module
 /module/controller
 /module/controller/handler
 ```
+
+* controllers
+* helpers
+* libraries (next up)
 * models
 * views
 
