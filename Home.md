@@ -19,6 +19,7 @@ Supported HMVC Methods (to date)
 
 ***
 **2015-NOV-24**
+
 Added in support for Module Helper files. Logic checks module helper first then follows revIgniter standard logic to locate Helper.
 
 **2015-Nov-19**
